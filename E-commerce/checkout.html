@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - ShopEase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+      <div class="logo">ShopEase</div>
+      <ul>
+          <li><a href="index.html">Home</a></li>
+        </ul>
+  </nav>
+  <section class="checkout-section">
+      <h2>Billing & Payment Details</h2>
+     <br><br> <form id="checkout-form">
+        <br>
+          <label>Name:</label><br>
+          <br><input type="text" name="name" required><br><br>
+          <label>Email:</label><br>
+          <br><input type="email" name="email" required><br><br>
+          <label>Address:</label><br>
+          <br><textarea name="address" required></textarea><br><br>
+          <label>Payment Method:</label><br>
+          <select name="payment" required>
+              <option value="card">Credit/Debit Card</option>
+              <option value="paypal">PayPal</option>
+          </select><br><br>
+          <button type="submit" class="btn">Place Order</button>
+     <br><br>
+        </form>
+  <br>
+    </section>
+  <footer>
+      <p>&copy; 2026 ShopEase. All Rights Reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

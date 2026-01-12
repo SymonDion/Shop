@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.logo{
+    font-weight: 1000;
+    color: rgb(250, 234, 5);
+    background: rgba(5, 0, 48, 0.582);
+    padding: 1rem;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+/* NAVBAR */
+.navbar {
+    background: #ff6600;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    align-items: center;
+    height: 150px;
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    background: rgba(248, 224, 3, 0.493);
+    padding: 0.5rem;
+    font-size: 12px;
+    font-weight: 1000;
+    border-radius: 5px;
+}
+.navbar a:hover{
+    background: fixed;
+}
+/* HERO */
+.hero {
+    background: url('img/FB_IMG_1757617292123.jpg') center/cover no-repeat;
+    height: 70vh;
+    align-items: center;
+    justify-content: center;
+    color: rgb(255, 255, 255);
+
+}
+.hero h1{
+    padding: 1rem;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.747);
+    font-weight: blod;
+    color: white;
+}
+.hero p{
+    
+    padding: 1rem;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.904);
+    font-weight: blod;
+    color: white;
+}
+.hero .btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px;
+    background: #ff9900;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.hero .btn:hover {
+    background: #cc7a00;
+}
+/* SECTION PREVIEWS */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.card {
+    background: #5c0101fb;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 250px;
+    padding: 1rem;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.76);
+}
+.card h3{
+    padding: 1rem;
+    color: white;
+}
+.card p {
+    background: black;
+    padding: 0.5rem;
+    color: white;
+    border-radius: 10px;
+    border: 1px solid;
+}
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #ff9900;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+    border: none;
+    box-shadow: 0 3px 30px black;
+}
+.btn:hover {
+    background: #cc7a00;
+    box-shadow: none;
+}
+p{
+    padding: 1rem;
+    font-weight: lighter;
+}
+form{
+    padding: 1rem;
+   border-radius: 5px;
+   box-shadow: 0 3px 30px rgb(122, 122, 122);
+    background: rgba(190, 189, 189, 0.541);
+}
+
+label{
+
+    font-weight: bold;
+    padding: 1rem;
+}
+input{
+    padding: 0.5rem;
+    width: 250px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 3px 40px rgb(73, 72, 72);
+}
+textarea{
+    
+    padding: 0.5rem;
+    width: 200px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 3px 40px rgb(73, 72, 72);
+}
+
+footer {
+    background: #010830;
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+}

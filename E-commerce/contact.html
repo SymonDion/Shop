@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - ShopEase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+      <div class="logo">ShopEase</div>
+      <ul>
+          <li><a href="index.html">Home</a></li>
+      </ul>
+  </nav>
+  <section>
+      <h2>Contact Form</h2>
+     <br> <form id="contact-form">
+      <br>
+          <label>Name:</label><br>
+          <br><input type="text" name="name" required><br><br>
+          <label>Email:</label><br>
+          <br><input type="email" name="email" required><br><br>
+          <label>Message:</label><br>
+          <br><textarea name="message" required></textarea><br><br>
+          <button type="submit" class="btn">Send Message</button>
+      <br><br>
+        </form>
+  </section>
+  <section>
+      <h2>Our Location</h2>
+      <iframe src="https://maps.google.com/maps?
+q=blantyre%20malawi&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+      width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </section>
+  <footer>
+      <p>&copy; 2026 ShopEase. All Rights Reserved.</p>
+  </footer>
+  <script>
+    const contactForm = document.getElementById('contact-form');
+    contactForm?.addEventListener('submit', function(e){
+      e.preventDefault();
+      alert("Message sent successfully!");
+      contactForm.reset();
+    });
+  </script>
+</body>
+</html>
